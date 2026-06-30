@@ -1,0 +1,14 @@
+{
+  "name": "favicon-gen",
+  "owner": {
+    "name": "Belmin Dzajic"
+  },
+  "plugins": [
+    {
+      "name": "favicon-gen",
+      "description": "Generate a complete favicon set (favicon.ico, PNGs, apple-touch, android-chrome, webmanifest, link tags) from one image — locally with ImageMagick, no upload to a third-party site.",
+      "source": "./favicon-gen",
+      "homepage": "https://github.com/bendza/claude-favicon-gen"
+    }
+  ]
+}
